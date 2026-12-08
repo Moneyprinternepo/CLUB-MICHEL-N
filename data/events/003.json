@@ -6,8 +6,8 @@
   "group_photo": "photos/events/003/group.jpeg",
   "participants": [
     { "member": "pedro", "quote": "Lo que más ilusión me hizo fue ver a Blanca y Noe poder comerse una croqueta" },
-    { "member": "blanca", "quote": "Mojar salsa no fue el mejor salseo" },
-    { "member": "noe", "quote": "Venga a comer, venga a hablar y los puerros sin fotografiar" }
+    { "member": "blanca", "quote": "Venga a comer, venga a hablar y los puerros sin fotografiar" },
+    { "member": "noe", "quote": "Mojar salsa no fue el mejor salseo" }
   ],
   "food": [
     { "name": "Degustación de AOVE regenerativo", "qty": 3 },
