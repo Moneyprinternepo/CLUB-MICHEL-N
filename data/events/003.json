@@ -1,0 +1,41 @@
+{
+  "id": "003",
+  "restaurant": "Desborre",
+  "date": "2026-12-08",
+  "total_bill": 262.50,
+  "group_photo": "photos/events/003/group.jpeg",
+  "participants": [
+    { "member": "pedro", "quote": "Lo que más ilusión me hizo fue ver a Blanca y Noe poder comerse una croqueta" },
+    { "member": "blanca", "quote": "Texto de ejemplo hasta que tengamos la buena" },
+    { "member": "noe", "quote": "Texto de ejemplo hasta que tengamos la buena" }
+  ],
+  "food": [
+    { "name": "Degustación de AOVE regenerativo", "qty": 3 },
+    { "name": "Croqueta verde", "qty": 3 },
+    { "name": "Puerros", "qty": 3, "desc": "Confitados, con una vinagreta de ajo verde, servidos con aliño de mojo y aceite de hierbabuena." },
+    { "name": "Champiñón tempurizado", "qty": 3, "desc": "Guiso de champiñón al pistou de perejil, con un huevo a baja temperatura y champiñón en tempura." },
+    { "name": "Alubias", "qty": 3, "desc": "Alubias con guiso escabechado de setas y aire de su propia cocción." },
+    { "name": "Coliflor con bechamel", "qty": 3, "desc": "Confitada en mantequilla noisette, con su propio crujiente, y una base de bechamel de panceta ahumada." },
+    { "name": "Cromático verde", "qty": 3, "desc": "Postre ligero hecho a base de verduras en diferentes texturas y elaboraciones." },
+    { "name": "Milhojas de calabaza", "qty": 3, "desc": "Mousse de calabaza y naranja, calabaza cocinada en toffee de ron y helado casero de calabaza y jengibre." }
+  ],
+  "drinks": [
+    { "name": "Botella de Godello", "qty": 1, "by": ["pedro", "blanca"] },
+    { "name": "Bebida de colorines", "qty": 1, "by": ["noe"] },
+    { "name": "Agua Solán de Cabras", "qty": 1 }
+  ],
+  "bill_items": [
+    { "concept": "Menú Vegetal ×3", "amount": 216.00 },
+    { "concept": "Godello", "amount": 34.00, "by": ["pedro", "blanca"] },
+    { "concept": "Bebida de colorines", "amount": 8.50, "by": ["noe"] },
+    { "concept": "Agua Solán de Cabras", "amount": 4.00 }
+  ],
+  "dish_photos": [
+    "photos/events/003/croqueta_verde.jpeg",
+    "photos/events/003/puerros.jpeg",
+    "photos/events/003/champinon_tempurizado.jpeg",
+    "photos/events/003/alubias.jpeg",
+    "photos/events/003/coliflor_bechamel.jpeg",
+    "photos/events/003/cromatico_verde.jpeg"
+  ]
+}
