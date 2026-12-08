@@ -24,6 +24,16 @@
       "id": "camila",
       "name": "Camila",
       "photo": "photos/profiles/camila.jpeg"
+    },
+    {
+      "id": "blanca",
+      "name": "Blanca",
+      "photo": "photos/profiles/blanca.jpeg"
+    },
+    {
+      "id": "noe",
+      "name": "Noe",
+      "photo": "photos/profiles/noe.jpeg"
     }
   ]
 }
